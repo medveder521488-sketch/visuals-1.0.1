@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "dev.visualcustomizer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SplashOverlayMixin", "WorldRendererMixin", "BiomeMixin", "HeldItemRendererMixin",
+             "GameRendererMixin", "ClientWorldMixin", "SpriteAtlasAccessor", "PlayerSkinMixin", "BackgroundRendererMixin", "SpriteContentsAccessor", "EntityRenderDispatcherMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
